@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Flappy Bird</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <h1>Flappy Bird</h1>
+
+    <div id="main">
+      <!-- Game panel on the left -->
+      <div class="stage">
+        <svg id="svgCanvas" width="600" height="400">
+          <!-- Restart button group. Keep the id for the marker. -->
+          <g id="gameOver" visibility="hidden">
+            <foreignObject x="240" y="180" width="140" height="48">
+              <div xmlns="http://www.w3.org/1999/xhtml" class="btn">
+                Restart
+              </div>
+            </foreignObject>
+          </g>
+        </svg>
+      </div>
+
+      <!-- HUD lives and score outside on the right -->
+      <aside id="hud" aria-hidden="true">
+        <div class="counter">
+          <span>Lives</span>
+          <strong id="livesText">3</strong>
+        </div>
+        <div class="counter">
+          <span>Score</span>
+          <strong id="scoreText">0</strong>
+        </div>
+      </aside>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
